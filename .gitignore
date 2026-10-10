@@ -1,0 +1,11 @@
+node_modules
+main.js
+*.map
+data.json
+.vscode
+.idea
+.DS_Store
+# generator\ の pytest が作る物(根の .gitignore は Python の物を見ていない)
+__pycache__/
+.pytest_cache/
+*.pyc

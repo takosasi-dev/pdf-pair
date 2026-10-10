@@ -1,0 +1,9 @@
+{
+	"id": "pdf-pair",
+	"name": "PDF Pair",
+	"version": "0.1.0",
+	"minAppVersion": "1.14.4",
+	"description": "Find PDFs that were built from an older version of their Markdown note. Read-only.",
+	"author": "takosasi-dev",
+	"isDesktopOnly": false
+}
