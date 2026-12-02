@@ -1,5 +1,7 @@
 # PDF Pair
 
+![PDF Pair の見出しの絵: md と PDF の白い紙 2 枚を色の輪でつなぎ、手前に緑の灯](docs/hero.png)
+
 Markdown のノート(md)と、そこから作った PDF の組を見つけ、その PDF が「今の md の中身」から作られた物かを、右サイドバーの一覧とタブの見出し部のアイコンで知らせる Obsidian プラグインです。vault のファイルは読むだけで、md も PDF も書き換えません(書くのはプラグイン自身の `data.json` だけ)。ネットワークには出ません。PC でもモバイルでも動く作りです。
 
 *English summary is at the bottom.*
